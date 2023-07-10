@@ -1,18 +1,10 @@
-### Stage 1
+### Stage 1 Requirement analysis
 
-Requirement analysis
+### Statg 2 UI design analysis
 
-### Statg 2 
+### Stage 3 Architecture design
 
-UI design analysis
-
-### Stage 3
-
-Architecture design
-
-### Stage 4
-
-Development and Unit tests
+### Stage 4 Development and Unit tests
 
 ### Stage 5 UI tests and documentation
 
