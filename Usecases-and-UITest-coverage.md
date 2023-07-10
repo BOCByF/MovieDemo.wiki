@@ -61,7 +61,7 @@ When user select search tab
 
 Then the movie item should not show favourite icon
 
-### SV-006: Offline mode enabled
+### SV-006: Enable offline mode
 Given user opens app
 
 When user select settings tab
