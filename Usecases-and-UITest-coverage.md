@@ -33,7 +33,7 @@ And user select search tab
 
 Then app shows search results with existing search terms
 
-Then app cannot show new data via pagination
+And app cannot show new data via pagination
 
 And app cannot search on any new term
 
