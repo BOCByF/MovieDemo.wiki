@@ -1,14 +1,14 @@
-**Search view:**
+## Search view:
 
-SV-001:
+### SV-001:
 
-**Favourites view:**
+## Favourites view:
 
-FV-001:
+### FV-001:
 
-**Settings view:**
+## Settings view:
 
-STV-001:
+### STV-001:
 
 Given user opens app
 
@@ -22,7 +22,7 @@ And app shows Offline message under offline settings item
 
 And app shows Offline alter on top of the screen
 
-STV-002:
+### STV-002:
 
 Given user opens app
 
