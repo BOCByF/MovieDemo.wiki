@@ -4,72 +4,119 @@
 
 ### SV-004:
 Given user opens app
+
 And user search with a query
+
 And user select a movie for details
+
 When user select favourite button
+
 Then favourite button should light up
 
 ## Favourites view:
 
 ### FV-001:
 Given user opens app
+
 And user search with a query
+
 And user select a movie for details
+
 When user select favourite button
+
 Then favourite button should light up
 
 ### FV-002:
 Given user opens app
+
 And user search with a query
+
 And user select a movie for details
+
 And user select favourite button
+
 When user select favourite tab
+
 Then the app show the favourite movie
 
 ### FV-003:
 Given user opens app
+
 And user search with a query
+
 And user select a movie for details
+
 And user select favourite button
+
 And user select favourite tab
+
 When user select a favourite movie
+
 Then app show movie details with favourite button light up
 
 ### FV-004:
 Given user opens app
+
 And user search with a query
+
 And user select a movie for details
+
 And user select favourite button
+
 And user select favourite tab
+
 And user select a favourite movie
+
 And app show movie details with favourite button light up
+
 When user click on favourite button
+
 Then favourite button should light off
 
 ### FV-005:
 Given user opens app
+
 And user search with a query
+
 And user select a movie for details
+
 And user select favourite button
+
 And user select favourite tab
+
 And user select a favourite movie
+
 And app show movie details with favourite button light up
+
 And user click on favourite button
+
 And favourite button should light off
+
 When user click on back button
+
 Then the favourite movie item should disappear in favourite tab
 
 ### FV-006:
 Given user opens app
+
 And user search with a query
+
 And user select a movie for details
+
 And user select favourite button
+
 And user select favourite tab
+
 And user select a favourite movie
+
 And app show movie details with favourite button light up
+
 And user click on favourite button
+
 And favourite button should light off
+
 When user select search tab
+
 Then the movie item should not show favourite icon
 
 ## Settings view:
