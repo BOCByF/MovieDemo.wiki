@@ -1,6 +1,29 @@
 ## Search view:
 
 ### SV-001:
+Given user opens app
+
+When user does not enter any search query
+
+Then app should show message "Start by enter a movie name in the search bar"
+
+### SV-002:
+Given user opens app
+
+When user enter search query "Jo"
+
+Then app show a list of movies with "Jo" in the name
+
+### SV-003:
+Given user opens app
+
+And user enter search query "Jo"
+
+And app show a list of movies with "Jo" in the name
+
+When user keep on scroll down
+
+Then app shows more movies
 
 ### SV-004:
 Given user opens app
@@ -12,6 +35,29 @@ And user select a movie for details
 When user select favourite button
 
 Then favourite button should light up
+
+### SV-005:
+Given user opens app
+
+And user search with a query
+
+And user select a movie for details
+
+And user select favourite button
+
+And user select favourite tab
+
+And user select a favourite movie
+
+And app show movie details with favourite button light up
+
+And user click on favourite button
+
+And favourite button should light off
+
+When user select search tab
+
+Then the movie item should not show favourite icon
 
 ## Favourites view:
 
@@ -95,29 +141,6 @@ And favourite button should light off
 When user click on back button
 
 Then the favourite movie item should disappear in favourite tab
-
-### FV-006:
-Given user opens app
-
-And user search with a query
-
-And user select a movie for details
-
-And user select favourite button
-
-And user select favourite tab
-
-And user select a favourite movie
-
-And app show movie details with favourite button light up
-
-And user click on favourite button
-
-And favourite button should light off
-
-When user select search tab
-
-Then the movie item should not show favourite icon
 
 ## Settings view:
 
